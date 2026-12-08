@@ -1,0 +1,28 @@
+{
+  "name": "합성 정답표 (정상 예시)",
+  "columns": ["no", "id", "answer", "verdict", "is_correct", "points", "price", "ref"],
+  "rows": [
+    {"no": 1, "id": "q1", "answer": "①", "verdict": "적합", "is_correct": true, "points": 2, "price": "1,000원", "ref": "g1"},
+    {"no": 2, "id": "q2", "answer": "③", "verdict": "부적합", "is_correct": false, "points": 3, "price": "2만원", "ref": "g2"},
+    {"no": 3, "id": "q3", "answer": "②", "verdict": "적합", "is_correct": true, "points": 2, "price": "3,000원", "ref": "g1, g2"}
+  ],
+  "totals": {"points": 7, "price": 24000},
+  "lint": {
+    "key": "id",
+    "required": ["no", "id", "answer", "verdict"],
+    "unique": [["id"]],
+    "number_col": "no",
+    "ranges": {"points": [0, 100]},
+    "enums": {"verdict": ["적합", "부적합"]},
+    "units": {
+      "price": {"allow": ["원", "만원"], "canonical": "원", "scale": {"원": 1, "만원": 10000}}
+    },
+    "sum_columns": ["points"],
+    "answer_col": "answer",
+    "verdict_col": "verdict",
+    "positive_verdicts": ["적합"],
+    "correct_col": "is_correct",
+    "refs": {"ref": "glossary"},
+    "targets": {"glossary": ["g1", "g2"]}
+  }
+}
