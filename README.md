@@ -33,7 +33,7 @@ lint/                                      패턴 02의 규칙 카탈로그를 �
   engine.py     대상 → 계층 판별 → 규칙 실행
   cli.py        python3 -m lint
   RULES.md      규칙 레퍼런스, 입력 형식, 오탐을 줄이는 장치, 못 잡는 것 목록
-tests/                                     규칙마다 결함/정상 케이스 (137 tests)
+tests/                                     규칙마다 결함/정상 케이스 (138 tests)
 examples/                                  합성 픽스처 (정상·결함), 데모 PDF 생성 스크립트
 ```
 
@@ -91,7 +91,7 @@ for finding in report.blocks:
 ### 테스트
 
 ```bash
-python3 -m unittest discover -s tests -v      # 137 tests
+python3 -m unittest discover -s tests -v      # 138 tests
 # 또는
 python3 -m pytest tests -q                    # pytest가 있는 환경에서
 ```
@@ -128,4 +128,4 @@ python3 -m pytest tests -q                    # pytest가 있는 환경에서
 | 날짜(KST) | 내용 |
 | --- | --- |
 | 2026-12-09 | 첫 공개: README, 패턴 01(레퍼런스 기반 빌드 수렴 루프), 패턴 02(결정론적 린터 우선 + 교차 검증 게이트) |
-| 2026-12-09 | 린터 구현: `lint/` 규칙 24개(카탈로그 22 + 확장 2), `python3 -m lint` CLI, `tests/` 137건, `examples/` 합성 픽스처, `lint/RULES.md` |
+| 2026-12-09 | 린터 구현: `lint/` 규칙 24개(카탈로그 22 + 확장 2), `python3 -m lint` CLI, `tests/` 138건, `examples/` 합성 픽스처, `lint/RULES.md` |
